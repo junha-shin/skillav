@@ -1,0 +1,102 @@
+{
+  "docs/es/README.md": {
+    "en": "0de97e56e072e1c1673a8d42be8cccc5bb274357ec59d01be10e5c9616540dde",
+    "translation": "0435f93d3d02ac9415b1b7018c2f1df2b80b6d85aeada10129881a1b66d06011"
+  },
+  "docs/es/license.md": {
+    "en": "f91c2ac7e8496e024b792eb8c7ab8f92cf2f623626484ac3c63359c7c2de8d8c",
+    "translation": "0bac4cf9a2c1fbc27ec6d94b5580a9fad5d8c79fbd608275afca614167f329c7"
+  },
+  "docs/es/release-notes.md": {
+    "en": "53a79ed416cc75377d4f2fa42f5bc3eb0ba38acb6aad1e39269bafe66c152439",
+    "translation": "7a79cc802e71b5cf78a8bad8bf68447e3252873e95864c6aa6e1c1df3d90ee18"
+  },
+  "docs/es/review-guide.md": {
+    "en": "73f5b5e8e611d85625d79fb1d055172be36929f9d95638b9c846cfa0635c3fdb",
+    "translation": "902c28a37a311feb5d363158f0afc7c7eba4e9db45cf3f15ee36cfe84986c4e1"
+  },
+  "docs/es/reviews.md": {
+    "en": "816fbf9185d0981778fec87595f22eb94ba2ed75d60735668663fdd6ce4c0904",
+    "translation": "608243865a0bc07344b4ad666abcd7f8437c2948f0f9f76857082c33c59d5122"
+  },
+  "docs/ja/README.md": {
+    "en": "0de97e56e072e1c1673a8d42be8cccc5bb274357ec59d01be10e5c9616540dde",
+    "translation": "d01b6db26ae24626876984805defe3b2e1c1b5a93092e14b0f4044755b25b410"
+  },
+  "docs/ja/license.md": {
+    "en": "f91c2ac7e8496e024b792eb8c7ab8f92cf2f623626484ac3c63359c7c2de8d8c",
+    "translation": "842833defaf44423065ebdc7f381412e0d53264050656d28dda0c3c739c9298e"
+  },
+  "docs/ja/release-notes.md": {
+    "en": "53a79ed416cc75377d4f2fa42f5bc3eb0ba38acb6aad1e39269bafe66c152439",
+    "translation": "4ecc1219d71c62f848c3bfbc6574c87d666be062ba30721ad47b3c333cfe4473"
+  },
+  "docs/ja/review-guide.md": {
+    "en": "73f5b5e8e611d85625d79fb1d055172be36929f9d95638b9c846cfa0635c3fdb",
+    "translation": "e89bb13b890867f3ad3681e4b0ccceaa928580c26f56caab92a8657496bd5d08"
+  },
+  "docs/ja/reviews.md": {
+    "en": "816fbf9185d0981778fec87595f22eb94ba2ed75d60735668663fdd6ce4c0904",
+    "translation": "d8c3f2a7f3d87de214ccdfb990b06ee86142fac210e5d148292198c0bb71e4cb"
+  },
+  "docs/ko/README.md": {
+    "en": "0de97e56e072e1c1673a8d42be8cccc5bb274357ec59d01be10e5c9616540dde",
+    "translation": "bd45a79f967cb77877bb566a2e5d7b216ae86dc5cbd68996156ecde47905d3c3"
+  },
+  "docs/ko/license.md": {
+    "en": "f91c2ac7e8496e024b792eb8c7ab8f92cf2f623626484ac3c63359c7c2de8d8c",
+    "translation": "c999dc28161b22c1abc35ef91409ed530c67836fa424e3843100586700f877c4"
+  },
+  "docs/ko/release-notes.md": {
+    "en": "53a79ed416cc75377d4f2fa42f5bc3eb0ba38acb6aad1e39269bafe66c152439",
+    "translation": "54fd3b6bf68679bdc523076647af2b88ebbc3f96e0a9e92343d3bad9a63aa81d"
+  },
+  "docs/ko/review-guide.md": {
+    "en": "73f5b5e8e611d85625d79fb1d055172be36929f9d95638b9c846cfa0635c3fdb",
+    "translation": "980684174f17bf7f28e704e7cb3e3c80ef39382dbff282e8867db68a5ec831f1"
+  },
+  "docs/ko/reviews.md": {
+    "en": "816fbf9185d0981778fec87595f22eb94ba2ed75d60735668663fdd6ce4c0904",
+    "translation": "e6280f2939805e95aa158d7e1ecc8a013d2ca9a6d5ec145215c26d11b931e4cf"
+  },
+  "docs/pt-BR/README.md": {
+    "en": "0de97e56e072e1c1673a8d42be8cccc5bb274357ec59d01be10e5c9616540dde",
+    "translation": "d6f18c8789dccd4d52e2d8fdf4cfb1d3a11c9d0ee1a8d9a599af2a3ef6a2a0f8"
+  },
+  "docs/pt-BR/license.md": {
+    "en": "f91c2ac7e8496e024b792eb8c7ab8f92cf2f623626484ac3c63359c7c2de8d8c",
+    "translation": "730e092a56bec32ad413fd2beb791842bcf0dd8d3b70c8ef2113d8c9c6f57526"
+  },
+  "docs/pt-BR/release-notes.md": {
+    "en": "53a79ed416cc75377d4f2fa42f5bc3eb0ba38acb6aad1e39269bafe66c152439",
+    "translation": "4b9a618e5eb5256a0568c222c9b62e68798ba5f0480816072dcfb99ea81232a0"
+  },
+  "docs/pt-BR/review-guide.md": {
+    "en": "73f5b5e8e611d85625d79fb1d055172be36929f9d95638b9c846cfa0635c3fdb",
+    "translation": "3ed243876af615f6f3436ab40d6cc3bdaa23b232ade1f5eba876b034aa3ac4c7"
+  },
+  "docs/pt-BR/reviews.md": {
+    "en": "816fbf9185d0981778fec87595f22eb94ba2ed75d60735668663fdd6ce4c0904",
+    "translation": "43fb079e76792e844af511c2bf0800ed5784c6f02fd100192725a01b978401ff"
+  },
+  "docs/zh-CN/README.md": {
+    "en": "0de97e56e072e1c1673a8d42be8cccc5bb274357ec59d01be10e5c9616540dde",
+    "translation": "de95ff69e830dd59dcadb99de30f39337c9cf8b11234d31e6af72696b9a1fda7"
+  },
+  "docs/zh-CN/license.md": {
+    "en": "f91c2ac7e8496e024b792eb8c7ab8f92cf2f623626484ac3c63359c7c2de8d8c",
+    "translation": "9cf1aa0303a8f2c819289b4abb9ad947eef68a50bac67bb93380e818a1c120bf"
+  },
+  "docs/zh-CN/release-notes.md": {
+    "en": "53a79ed416cc75377d4f2fa42f5bc3eb0ba38acb6aad1e39269bafe66c152439",
+    "translation": "bce7214d5e2e8c1c3cca84de20e4daa21fafd76994b0a54fd3cce8123a65eebb"
+  },
+  "docs/zh-CN/review-guide.md": {
+    "en": "73f5b5e8e611d85625d79fb1d055172be36929f9d95638b9c846cfa0635c3fdb",
+    "translation": "fc5f16b31a8cfba3d990090171135eec4d3fdbdf34f7f0bc8782621d70ae4d8e"
+  },
+  "docs/zh-CN/reviews.md": {
+    "en": "816fbf9185d0981778fec87595f22eb94ba2ed75d60735668663fdd6ce4c0904",
+    "translation": "b67a3634daf8402b374182778f43fe5efa326cc31ffc66ce3a30a2a9913fc38c"
+  }
+}

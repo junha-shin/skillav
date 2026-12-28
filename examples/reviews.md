@@ -1,5 +1,5 @@
-| **English** | [한국어](../docs/ko/reviews.md) |
-| :---: | :---: |
+| **English** | [한국어](../docs/ko/reviews.md) | [简体中文](../docs/zh-CN/reviews.md) | [日本語](../docs/ja/reviews.md) | [Español](../docs/es/reviews.md) | [Português (Brasil)](../docs/pt-BR/reviews.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
 [Home](../README.md) · [Review guide](../docs/en/review-guide.md) · **Example reviews** · [Release notes](../docs/en/release-notes.md) · [License](../docs/en/license.md)
 
@@ -39,6 +39,8 @@ A report writer now asks for permission to edit every calendar. The old checklis
 - **Action** — Revisit the affected report writer. Keep the rule pending until a person reviews it.
 
 ## Acceptance cases
+
+See the [decision criteria](../docs/en/review-guide.md#report) in the review guide.
 
 Read each row as a separate hypothetical case. Assume all unmentioned applicable checks are complete and clear. Check both the decision and the explanation. These are expected answers, not measured detection rates.
 

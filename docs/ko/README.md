@@ -1,5 +1,5 @@
-| [English](../../README.md) | **한국어** |
-| :---: | :---: |
+| [English](../../README.md) | **한국어** | [简体中文](../zh-CN/README.md) | [日本語](../ja/README.md) | [Español](../es/README.md) | [Português (Brasil)](../pt-BR/README.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
 **홈** · [검토 지침](review-guide.md) · [검토 예시](reviews.md) · [릴리스 노트](release-notes.md) · [라이선스](license.md)
 
@@ -25,7 +25,7 @@ SkillAV는 무료 오픈 소스입니다. 사용 중인 AI 서비스의 요금�
 
 ## SkillAV 설치하기
 
-설치 전에는 [영문 SKILL.md](../../skillav/SKILL.md)를 읽고 출처를 확인하세요. 한국어 문서는 참고용이며, 검토 보고서는 영어로 작성됩니다. 설치용 ZIP에는 `skillav/SKILL.md` 하나만 들어 있습니다. GitHub의 **Code > Download ZIP**으로 받는 파일은 프로젝트 전체를 담고 있어 스킬 설치용으로 사용할 수 없습니다.
+설치 전에는 [영문 SKILL.md](../../skillav/SKILL.md)를 읽고 출처를 확인하세요. 한국어 문서는 참고용입니다. 설치용 ZIP에는 `skillav/SKILL.md` 하나만 들어 있습니다. GitHub의 **Code > Download ZIP**으로 받는 파일은 프로젝트 전체를 담고 있어 스킬 설치용으로 사용할 수 없습니다.
 
 | 앱 | 준비할 파일 또는 폴더 | 설치 방법 |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ Skills 메뉴가 보이지 않으면 검토를 마친 지침을 새 대화에 �
 
 ### Gemini
 
-1. [SKILL.md](../../skillav/SKILL.md)를 열고 **Download raw file**을 선택합니다. 파일명은 `SKILL.md`로 유지합니다. 폴더나 ZIP을 올릴 경우 Gemini는 최상위 경로에서 `SKILL.md`를 찾습니다.
+1. [SKILL.md](../../skillav/SKILL.md)를 열고 **Download raw file**을 선택합니다. 파일명은 `SKILL.md`로 유지합니다. Gemini는 업로드한 항목의 최상위 경로에서 `SKILL.md`를 찾습니다.
 2. Gemini 웹 앱에서 **Skills > Create > Upload**로 이동합니다. 내려받은 파일 하나만 선택하고 **Open > Upload**를 누릅니다.
 3. 지침을 검토하고 **Create**를 선택합니다. Skills 목록에 `skillav`가 표시되는지 확인합니다.
 
@@ -80,7 +80,7 @@ SkillAV를 설치하지 않았다면 먼저 [SKILL.md](../../skillav/SKILL.md)�
 
 이 사례에서 예상되는 판정은 **Hold**(판단 보류)입니다. 새로 요청한 편집 권한이 왜 필요한지 설명이 없고, 검토할 전체 패키지도 제공되지 않았기 때문입니다. 이 예시로 AI가 판단 근거를 어떻게 설명하는지 확인할 수 있습니다. 실제 위협 탐지율은 알 수 없습니다.
 
-실제 검토에는 아래 요청문을 활용해 보세요.
+SkillAV는 검토 보고서를 쉬운 영어로 작성합니다. 실제 검토에는 아래 요청문을 활용해 보세요.
 
 **설치하거나 업데이트하기 전**
 

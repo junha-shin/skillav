@@ -1,5 +1,5 @@
-| [English](../../examples/reviews.md) | **한국어** |
-| :---: | :---: |
+| [English](../../examples/reviews.md) | **한국어** | [简体中文](../zh-CN/reviews.md) | [日本語](../ja/reviews.md) | [Español](../es/reviews.md) | [Português (Brasil)](../pt-BR/reviews.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
 [홈](README.md) · [검토 지침](review-guide.md) · **검토 예시** · [릴리스 노트](release-notes.md) · [라이선스](license.md)
 

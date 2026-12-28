@@ -1,5 +1,5 @@
-| **English** | [한국어](../ko/license.md) |
-| :---: | :---: |
+| **English** | [한국어](../ko/license.md) | [简体中文](../zh-CN/license.md) | [日本語](../ja/license.md) | [Español](../es/license.md) | [Português (Brasil)](../pt-BR/license.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
 [Home](../../README.md) · [Review guide](review-guide.md) · [Example reviews](../../examples/reviews.md) · [Release notes](release-notes.md) · **License**
 

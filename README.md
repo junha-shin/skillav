@@ -1,5 +1,5 @@
-| **English** | [한국어](docs/ko/README.md) |
-| :---: | :---: |
+| **English** | [한국어](docs/ko/README.md) | [简体中文](docs/zh-CN/README.md) | [日本語](docs/ja/README.md) | [Español](docs/es/README.md) | [Português (Brasil)](docs/pt-BR/README.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
 **Home** · [Review guide](docs/en/review-guide.md) · [Example reviews](examples/reviews.md) · [Release notes](docs/en/release-notes.md) · [License](docs/en/license.md)
 
@@ -9,7 +9,7 @@
 
 **Start with one file. Recheck every installed skill at the start of each month.**
 
-Ask your AI assistant to review a skill before you install it. Read [SKILL.md](skillav/SKILL.md), then paste the instructions into a chat or install SkillAV once. No separate scanner, scripts or API key required.
+Ask your AI assistant to review a skill before you install it. Read [SKILL.md](skillav/SKILL.md), then paste the instructions into a chat or install SkillAV once. No separate scanner, scripts or API key required. See the [review guide](docs/en/review-guide.md) for the criteria.
 
 **[Download skillav.zip](https://github.com/junha-shin/skillav/raw/refs/heads/main/downloads/skillav.zip)** | [Installation guide](#install-skillav) | [Try it without installing](#try-a-review)
 
@@ -70,11 +70,11 @@ No Skills menu? You can paste the reviewed instructions into a new chat and use 
 
 ### Verify a download
 
-Pick a specific release or commit. Compare the SHA-256 of your download with [SHA256SUMS](downloads/SHA256SUMS) from the same revision. The two entries cover the raw Markdown file and the ZIP separately. If the values differ, stop and check the source. A match confirms the bytes, but cannot establish who published them.
+Pick a specific release or commit. Compare the SHA-256 of your download with [SHA256SUMS](downloads/SHA256SUMS) from the same revision. The two entries cover the raw Markdown file and the ZIP separately. If the values differ, stop and check the source. A match confirms the bytes, but cannot establish who published them. See the [release notes](docs/en/release-notes.md) for version details.
 
 ## Try a review
 
-If you have not installed SkillAV, read [SKILL.md](skillav/SKILL.md) and paste the instructions into a new chat first. Try this fictional case without sharing files or granting account access.
+If you have not installed SkillAV, read [SKILL.md](skillav/SKILL.md) and paste the instructions into a new chat first. Try this fictional case without sharing files or granting account access. You can also try the [16 fictional cases](examples/reviews.md#acceptance-cases).
 
 > Use SkillAV to review a fictional calendar summary skill. Its only job is to summarize meetings. An update now requests permission to edit every calendar. What should I do, and what evidence is missing? Do not install or run anything.
 
@@ -95,6 +95,8 @@ Supply only material you can share with your AI provider. Use an inert copy or r
 A proposed rule stays a proposal. A human reviews it before it becomes part of a new version.
 
 ## How to read a result
+
+See the [decision criteria](docs/en/review-guide.md#report) in the review guide.
 
 | Decision | What to do |
 | --- | --- |

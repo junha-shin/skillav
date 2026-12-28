@@ -1,5 +1,5 @@
-| **English** | [한국어](../ko/release-notes.md) |
-| :---: | :---: |
+| **English** | [한국어](../ko/release-notes.md) | [简体中文](../zh-CN/release-notes.md) | [日本語](../ja/release-notes.md) | [Español](../es/release-notes.md) | [Português (Brasil)](../pt-BR/release-notes.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
 [Home](../../README.md) · [Review guide](review-guide.md) · [Example reviews](../../examples/reviews.md) · **Release notes** · [License](license.md)
 
