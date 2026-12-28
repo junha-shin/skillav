@@ -1,4 +1,4 @@
-| **English** | [&#54620;&#44397;&#50612;](README.ko.md) |
+| **English** | [&#54620;&#44397;&#50612;](docs/ko/README.md) |
 | :---: | :---: |
 
 <img src="assets/wordmark.svg" alt="Skill.AV" width="220">
