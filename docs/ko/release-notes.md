@@ -1,4 +1,4 @@
-| [English](https://github.com/junha-shin/skillav/releases/tag/v0.1.0) | **한국어** |
+| [English](../en/release-notes.md) | **한국어** |
 | :---: | :---: |
 
 [홈](README.md) · [검토 지침](review-guide.md) · [검토 예시](reviews.md) · **릴리스 노트** · [라이선스](license.md)
