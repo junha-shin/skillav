@@ -1,5 +1,7 @@
-| **English** | [&#54620;&#44397;&#50612;](docs/ko/README.md) |
+| **English** | [한국어](docs/ko/README.md) |
 | :---: | :---: |
+
+**Home** · [Review guide](docs/en/review-guide.md) · [Example reviews](examples/reviews.md) · [Release notes](docs/en/release-notes.md) · [License](docs/en/license.md)
 
 <img src="assets/wordmark.svg" alt="Skill.AV" width="220">
 
@@ -19,7 +21,7 @@ A new security advisory can change last month's decision even if the files are i
 
 Set a calendar reminder for the start of each month. **Installing SkillAV does not schedule reviews.** If your app supports [scheduled tasks](#what-runs-automatically), check that the task can access the skill and the files. Save the short note at the end of each report privately for next month.
 
-SkillAV is free and open source. Your AI provider's fees and usage limits still apply. [Example reviews](examples/reviews.md) | [MIT license](LICENSE)
+SkillAV is free and open source. Your AI provider's fees and usage limits still apply. [Example reviews](examples/reviews.md) | [MIT license](docs/en/license.md)
 
 ## Install SkillAV
 
@@ -124,3 +126,7 @@ For needs beyond a chat review, evaluate these projects separately. SkillAV neve
 ## Help improve the checks
 
 Start with the [fictional cases](examples/reviews.md). For a proposed rule, describe the evidence, one risky case, one harmless case, and the extra access or cost. Use only synthetic examples in public issues. Never post credentials, live samples, private reports or real inventories.
+
+---
+
+[Back to top](#skillav) · [Review guide →](docs/en/review-guide.md)
