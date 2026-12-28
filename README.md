@@ -1,14 +1,25 @@
+| **English** | [&#54620;&#44397;&#50612;](README.ko.md) |
+| :---: | :---: |
+
 <img src="assets/wordmark.svg" alt="Skill.AV" width="220">
 
 # SkillAV
 
-**Should I still trust the skills I installed last month?**
+**Start with one file. Recheck every installed skill at the start of each month.**
 
-SkillAV helps your AI assistant review a skill before you install it, recheck skills you already use, and suggest ways to improve the review. An unchanged skill can deserve a different decision when a new advisory comes out.
+Ask your AI assistant to review a skill before you install it. Read [SKILL.md](skillav/SKILL.md), then paste the instructions into a chat or install SkillAV once. No separate scanner, scripts or API key required.
 
-SkillAV is free and open source. Its only file is a readable Markdown document. It needs no separate scanner, API key or background service. Your AI provider's plan and usage limits still apply.
+**[Download skillav.zip](https://github.com/junha-shin/skillav/raw/refs/heads/main/downloads/skillav.zip)** | [Installation guide](#install-skillav) | [Try it without installing](#try-a-review)
 
-**[Download skillav.zip](https://github.com/junha-shin/skillav/raw/refs/heads/main/downloads/skillav.zip)** | [Read SKILL.md](skillav/SKILL.md) | [Example reviews](examples/reviews.md) | [MIT license](LICENSE)
+## Monthly review of all installed skills
+
+A new security advisory can change last month's decision even if the files are identical. At the start of each month, use this prompt to repeat **every applicable check for every accessible skill**, including unchanged versions.
+
+> Use SkillAV for a full monthly review. List the installed skills in each environment I authorize. Review every skill you can access, including unchanged versions. Repeat all applicable checks with current evidence. Compare with my last note if available. List anything you could not verify and suggest improvements to the checklist. Make no changes.
+
+Set a calendar reminder for the start of each month. **Installing SkillAV does not schedule reviews.** If your app supports [scheduled tasks](#what-runs-automatically), check that the task can access the skill and the files. Save the short note at the end of each report privately for next month.
+
+SkillAV is free and open source. Your AI provider's fees and usage limits still apply. [Example reviews](examples/reviews.md) | [MIT license](LICENSE)
 
 ## Install SkillAV
 
@@ -61,7 +72,7 @@ Pick a specific release or commit. Compare the SHA-256 of your download with [SH
 
 ## Try a review
 
-Start with this fictional case. It needs no private files or account access.
+If you have not installed SkillAV, read [SKILL.md](skillav/SKILL.md) and paste the instructions into a new chat first. Try this fictional case without sharing files or granting account access.
 
 > Use SkillAV to review a fictional calendar summary skill. Its only job is to summarize meetings. An update now requests permission to edit every calendar. What should I do, and what evidence is missing? Do not install or run anything.
 
@@ -74,12 +85,6 @@ SkillAV writes reports in plain English. Try these prompts for real reviews.
 > Use SkillAV to review this proposed skill as text. What could it read, change or send? Show the evidence and tell me what to do next. Do not run or install it.
 
 Supply only material you can share with your AI provider. Use an inert copy or redacted text, outside the host's installer. Skip credentials, private keys and personal records. If you only have a name or a link, expect a limited answer.
-
-**Once a month**
-
-> Use SkillAV to recheck all installed skills you can access in the environments I authorize. Include unchanged versions. Compare with my last note, check current advisories where permitted, and list anything you could not verify. Review the checklist too. Make no changes.
-
-Keep the short note from the end of each report privately. Paste it next time. Even if the files have not changed, a newly disclosed problem in a dependency can change the decision.
 
 **Improve the review itself**
 
@@ -101,7 +106,7 @@ An inaccessible environment is **unable to assess**. A scan of one visible file 
 
 SkillAV makes recommendations. It has no background service, storage, automatic updates or installation controls. Downloading it does not schedule reviews. Its code-free design works within your existing AI plan, permissions and usage limits. Your provider may charge for access.
 
-Use a recurring calendar reminder by default. If your host supports scheduling, try the monthly prompt once and check that the scheduled run can see both SkillAV and the intended files. If it cannot, use a reminder. See [ChatGPT tasks](https://help.openai.com/en/articles/10291617-tasks-in-chatgpt), [Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) and [Gemini schedules](https://support.google.com/gemini/answer/16316416?hl=en).
+If your app supports scheduling, try the [monthly review prompt](#monthly-review-of-all-installed-skills) once as a scheduled task. Confirm that the report lists the expected environments and skills. If the task cannot access them, use a reminder and run the review in a chat. See [ChatGPT tasks](https://help.openai.com/en/articles/10291617-tasks-in-chatgpt), [Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) and [Gemini schedules](https://support.google.com/gemini/answer/16316416?hl=en).
 
 ## Public evidence and optional tools
 
