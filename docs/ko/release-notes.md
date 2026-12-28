@@ -1,4 +1,7 @@
-[한국어 문서 홈](README.md) | [English](https://github.com/junha-shin/skillav/releases/tag/v0.1.0)
+| [English](https://github.com/junha-shin/skillav/releases/tag/v0.1.0) | **한국어** |
+| :---: | :---: |
+
+[홈](README.md) · [검토 지침](review-guide.md) · [검토 예시](reviews.md) · **릴리스 노트** · [라이선스](license.md)
 
 # SkillAV v0.1.0 릴리스 노트
 
@@ -27,3 +30,7 @@ SkillAV는 Markdown 파일 하나로 구성되며 실행 스크립트가 없습�
 가상 사례는 기대하는 판정을 설명합니다. 실제 위협 탐지율을 측정한 결과는 없습니다. 설치 안내는 각 서비스의 공식 문서를 기준으로 작성했으며, 이 버전을 공개할 때 실제 플랫폼별 설치 테스트는 진행하지 않았습니다.
 
 [영문 MIT 라이선스](../../LICENSE) | [한국어 참고 번역](license.md)
+
+---
+
+[← 검토 예시](reviews.md) · [라이선스 →](license.md)
