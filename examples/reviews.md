@@ -1,3 +1,8 @@
+| **English** | [한국어](../docs/ko/reviews.md) |
+| :---: | :---: |
+
+[Home](../README.md) · [Review guide](../skillav/SKILL.md) · **Example reviews** · [Release notes](https://github.com/junha-shin/skillav/releases/tag/v0.1.0) · [License](../LICENSE)
+
 # Example reviews
 
 All names, versions, dates and events here are fictional. Use these cases to review the instructions without installing a skill, contacting a service or uploading a real report.
@@ -55,3 +60,7 @@ Read each row as a separate hypothetical case. Assume all unmentioned applicable
 | 14 | The package check completed. The exact public commit is known but its lookup failed. | Hold. Report package and commit coverage separately. |
 | 15 | One account and one device have skills with the same name but different revisions. | Keep two results and identify which revision belongs to each environment. |
 | 16 | A note from last month lists a skill missing from the current view. | Say “no longer seen” and keep the gap visible. Do not assume removal. |
+
+---
+
+[Back to SkillAV](../README.md)
