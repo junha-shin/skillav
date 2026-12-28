@@ -1,7 +1,7 @@
 | **English** | [한국어](../docs/ko/reviews.md) |
 | :---: | :---: |
 
-[Home](../README.md) · [Review guide](../skillav/SKILL.md) · **Example reviews** · [Release notes](https://github.com/junha-shin/skillav/releases/tag/v0.1.0) · [License](../LICENSE)
+[Home](../README.md) · [Review guide](../docs/en/review-guide.md) · **Example reviews** · [Release notes](../docs/en/release-notes.md) · [License](../docs/en/license.md)
 
 # Example reviews
 
@@ -63,4 +63,4 @@ Read each row as a separate hypothetical case. Assume all unmentioned applicable
 
 ---
 
-[Back to SkillAV](../README.md)
+[← Review guide](../docs/en/review-guide.md) · [Release notes →](../docs/en/release-notes.md)
