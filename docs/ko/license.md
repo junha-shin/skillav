@@ -1,4 +1,4 @@
-| [English](../../LICENSE) | **한국어** |
+| [English](../en/license.md) | **한국어** |
 | :---: | :---: |
 
 [홈](README.md) · [검토 지침](review-guide.md) · [검토 예시](reviews.md) · [릴리스 노트](release-notes.md) · **라이선스**
